@@ -44,8 +44,9 @@
       </button>
     </div>
 
-    <!-- Menu Navigasi Mobile (Muncul saat tombol Menu diklik) -->
-    <nav id="mobileMenu" class="hidden md:hidden bg-gray-50 border-t border-gray-300 px-4 py-3 space-y-2 text-sm">
+    <!-- Menu Navigasi Mobile (Muncul melayang di depan konten saat tombol diklik) -->
+    <nav id="mobileMenu"
+      class="hidden md:hidden absolute top-full left-0 w-full z-50 bg-gray-50 border-y border-gray-300 shadow-md px-4 py-3 space-y-2 text-sm">
       <a href="#about" class="block py-1">Tentang</a>
       <a href="#experience" class="block py-1">Pengalaman</a>
       <a href="#skills" class="block py-1">Skills</a>
@@ -80,8 +81,8 @@
       </div>
 
       <!-- Contoh Implementasi Foto Profil (Ganti file profil.jpeg di folder assets dengan fotomu) -->
-      <div class="h-64 bg-gray-100 rounded-xl overflow-hidden flex items-center justify-center">
-        <img src="assets/profil.jpeg" alt="Foto Profil" class="w-full h-full object-cover">
+      <div class="w-56 sm:w-64 md:w-72 aspect-square mx-auto bg-gray-100 rounded-2xl overflow-hidden flex items-center justify-center">
+        <img src="assets/photo-profile.jpg" alt="Foto Profil" class="w-full h-full object-cover">
       </div>
 
     </section>
@@ -101,7 +102,7 @@
 
     <!-- ==================== 4. PENGALAMAN / PENDIDIKAN ==================== -->
     <section id="experience" class="max-w-3xl mx-auto py-14 px-4">
-      <h2 class="text-2xl font-bold text-center mb-8">Pengalaman &amp; Pendidikan</h2>
+      <h2 class="text-2xl font-bold text-center mb-8">Pengalaman dan Pendidikan</h2>
 
       <div class="space-y-4">
         <!-- bisa ditambahkan lagi dengan copy-paste bagian kode yang dibungkus oleh tag div -->
@@ -143,11 +144,11 @@
     <section id="projects" class="max-w-4xl mx-auto py-14 px-4">
       <h2 class="text-2xl font-bold text-center mb-8">Projects</h2>
 
-      <div class="grid md:grid-cols-3 gap-6">
+      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
         <!-- bisa ditambahkan lagi dengan copy-paste bagian kode yang dibungkus oleh tag article -->
         <!-- Card Project 1 (Contoh sudah memakai tag img dari folder assets) -->
         <article class="border border-gray-300 rounded-xl p-4 bg-white">
-          <div class="h-36 bg-gray-100 border border-gray-200 rounded-lg mb-3 overflow-hidden">
+          <div class="aspect-square bg-gray-100 border border-gray-200 rounded-lg mb-3 overflow-hidden">
             <img src="assets/project.jpeg" alt="Gambar Project 1" class="w-full h-full object-cover">
           </div>
           <h3 class="font-semibold text-base mb-1">[Judul Project 1]</h3>
@@ -157,7 +158,7 @@
         <!-- Card Project 2 -->
         <article class="border border-gray-300 rounded-xl p-4 bg-white">
           <div
-            class="h-36 bg-gray-100 border border-dashed border-gray-300 rounded-lg mb-3 flex items-center justify-center text-gray-400 text-xs">
+            class="aspect-square bg-gray-100 border border-dashed border-gray-300 rounded-lg mb-3 flex items-center justify-center text-gray-400 text-xs">
             [ Gambar Project 2 ]
           </div>
           <h3 class="font-semibold text-base mb-1">[Judul Project 2]</h3>
@@ -167,7 +168,7 @@
         <!-- Card Project 3 -->
         <article class="border border-gray-300 rounded-xl p-4 bg-white">
           <div
-            class="h-36 bg-gray-100 border border-dashed border-gray-300 rounded-lg mb-3 flex items-center justify-center text-gray-400 text-xs">
+            class="aspect-square bg-gray-100 border border-dashed border-gray-300 rounded-lg mb-3 flex items-center justify-center text-gray-400 text-xs">
             [ Gambar Project 3 ]
           </div>
           <h3 class="font-semibold text-base mb-1">[Judul Project 3]</h3>
